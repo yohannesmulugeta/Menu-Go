@@ -28,4 +28,6 @@ jobs:
       - run: npm run check:menu-production
       - run: npm run check:menu-private-runtime
       - run: npm run check:menu-features
+      - run: node scripts/check-sapore.mjs
+      - run: node scripts/prepare-sapore-release.mjs
       - run: npm run check

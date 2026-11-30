@@ -1,5 +1,6 @@
 import {DurableObject} from 'cloudflare:workers';
 import runtime,{dispatchPrivateOperation} from './private-runtime.mjs';
+import {saporeBrand} from './sapore-brand.mjs';
 
 // Private binding only: no public URL, fetch handler, stored passwords or timers.
 // Auth requests are partitioned by source; image requests by restaurant. The
@@ -10,4 +11,4 @@ export class MenuPrivateOperations extends DurableObject {
   }
 }
 
-export default runtime;
+export default {...runtime,fetch(request,env,ctx){return saporeBrand(request)||runtime.fetch(request,env,ctx);}};

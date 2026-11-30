@@ -1,11 +1,13 @@
 import {publicScript} from './public-script.mjs';
 import {FEATURE_KEYS} from '../config/registry.mjs';
-const releases=Object.freeze({classic:{version:2,layout:'abol'},abol:{version:1,layout:'abol'},mokodo:{version:1,layout:'mokodo'},sheba:{version:1,layout:'sheba'},occasion:{version:1,layout:'occasion'}});
+import {renderItalianMenu} from './italian-editorial.mjs';
+const releases=Object.freeze({classic:{version:2,layout:'abol'},abol:{version:1,layout:'abol'},mokodo:{version:1,layout:'mokodo'},sheba:{version:1,layout:'sheba'},occasion:{version:1,layout:'occasion'},'italian-editorial':{version:1,layout:'italian-editorial'}});
 export const TEMPLATE_RELEASES=Object.freeze(Object.entries(releases).map(([id,r])=>({id,version:r.version,supported_features:FEATURE_KEYS})));
 const escape=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const imageURL=v=>{try{const u=new URL(v);return u.protocol==='https:'&&!u.username&&!u.password?u.href:null;}catch{return null;}};
 export function renderMenu(dto,{nonce,preview=true}={}){
  const release=releases[dto.template.id];if(!release||release.version!==dto.template.version)throw Error('Unsupported template release.');
+ if(release.layout==='italian-editorial')return renderItalianMenu(dto,{nonce,preview});
  const on=k=>dto.features[k]===true,items=dto.items||[],categories=on('menu.categories')?dto.categories||[]:[],theme=dto.theme;
  const money=v=>new Intl.NumberFormat('en-ET',{minimumFractionDigits:2,maximumFractionDigits:2}).format(v);
  const photo=(url,cls,attrs='')=>imageURL(url)?`<img class="${cls}" src="${escape(imageURL(url))}" alt="" ${attrs}>`:'';

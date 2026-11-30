@@ -8,3 +8,7 @@ dist
 dist-cloudflare
 cloudflare/frontend/public
 .wrangler/
+
+# Local Sapore accounts, databases and review output
+.sapore-local/
+output/sapore/

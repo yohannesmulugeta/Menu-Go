@@ -59,7 +59,7 @@ assert.equal((await (await request('/api/restaurants?search=%25',{token:manager}
 assert.equal((await request('/api/restaurants?offset=-1')).status,400);
 assert.equal((await request('/api/restaurants?offset=Infinity')).status,400);
 assert.equal((await request('/api/platform/onboarding-options',{token:manager})).status,403);
-assert.equal((await (await request('/api/platform/onboarding-options')).json()).templates.length,5);
+assert.equal((await (await request('/api/platform/onboarding-options')).json()).templates.length,6);
 const legacy=await request('/api/platform/restaurants');assert(Array.isArray(await legacy.json()));
 // Dashboard filters do not delete fixtures, change access, or hide production data.
 for(const [id,user,status] of [['fixture-own','manager','suspended'],['fixture-foreign','foreign','suspended'],['filter-active','manager','active']]){
