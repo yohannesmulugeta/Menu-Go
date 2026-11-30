@@ -1,0 +1,70 @@
+{
+  "restaurant": {"id":"local-sapore","name":"SAPORE","slug":"sapore","currency":"ETB","timezone":"Africa/Addis_Ababa"},
+  "title":"Lunch & Dinner Menu",
+  "tagline":"A taste of Italy.",
+  "closing":"Buon Appetito!",
+  "disclosure":"All prices are exclusive of 15% VAT and 5% service charge.",
+  "provenance":"Transcribed from the three supplied printed-menu photographs and the owner's 46-item brief. Spelling and punctuation normalized only where clear. No dish photographs supplied.",
+  "categories":[
+    {"id":"salad","name":"Salad","items":[
+      {"name":"Jungle Salad","price":600,"description":"Sliced tomato, sliced onion, lettuce, olive, sweet corn, cucumber and sesame seed, accompanied with toasted bread."},
+      {"name":"Tuna Salad","price":850,"description":"Tuna, sliced tomato, sliced onion, lettuce, olive, sweet corn, cucumber and sesame seed, accompanied with toasted bread."},
+      {"name":"Side Salad","price":400,"description":"Sliced tomato, sliced onion, lettuce, olive, sweet corn, cucumber and sesame seed, accompanied with toasted bread."},
+      {"name":"Chicken Salad","price":800,"description":"Chicken, sliced tomato, sliced onion, lettuce, olive, sweet corn, cucumber and sesame seed, accompanied with toasted bread."}
+    ]},
+    {"id":"pasta","name":"Pasta","items":[
+      {"name":"Arrabbiata","price":750,"description":"Pasta served with spicy tomato sauce."},
+      {"name":"Mushroom Pasta","price":850,"description":"Pasta served with vegan white sauce and mushrooms."},
+      {"name":"Pesto Pasta with Fish","price":900,"description":"Pasta served with homemade pesto sauce, onion ring, grilled tomato and Nile perch."},
+      {"name":"Ragu","price":900,"description":"Pasta served with homemade bolognese sauce."},
+      {"name":"Al Pomodoro","price":800,"description":"Pasta served with homemade tomato sauce and olive."},
+      {"name":"Polpettini","price":900,"description":"Pasta served with meatball and homemade tomato sauce."},
+      {"name":"Chicken Alfredo","price":950,"description":"Pasta served with homemade white sauce, chicken and gorgonzola cheese."},
+      {"name":"Creamy Ragu","price":900,"description":"Pasta served with homemade pink sauce."}
+    ]},
+    {"id":"lasagna","name":"Lasagna","items":[
+      {"name":"Sapore Lasagna","price":1199,"description":"Parmigiano, gorgonzola, mozzarella, cream cheese and bolognese sauce, accompanied with side salad."},
+      {"name":"Cheese Lasagna","price":1099,"description":"Homemade tomato sauce, béchamel and mozzarella cheese, accompanied with side salad."},
+      {"name":"Lasagna Bianca","price":1099,"description":"Béchamel, mozzarella cheese, gorgonzola cheese and homemade lasagna sheet."},
+      {"name":"Vegan Lasagna","price":1099,"description":"Vegan soybean cheese, homemade vegan lasagna sheet, spinach and mushroom, accompanied with side salad.","seasonal":"Available only during fasting season"},
+      {"name":"Classic Lasagna","price":1199,"description":"Traditional Italian ragu sauce with homemade béchamel and Parmigiano."},
+      {"name":"Beef Lasagna","price":1099,"description":"Bolognese sauce, mozzarella cheese and homemade lasagna sheet, accompanied with side salad."},
+      {"name":"Lasagna Verde","price":1099,"description":"Pesto basilica, béchamel, mozzarella and homemade lasagna sheet, accompanied with side salad."},
+      {"name":"Fish Lasagna","price":1099,"description":"Nile perch, pesto, homemade tomato sauce, mushroom, carrot and zucchini, accompanied with side salad.","seasonal":"Available only during fasting season"}
+    ]},
+    {"id":"mains","name":"Mains","items":[
+      {"name":"Grilled Chicken","price":1350,"description":"Grilled chicken accompanied with cooked vegetables. Add a choice of pasta."},
+      {"name":"Chicken Cutlet","price":1350,"description":"Breaded chicken breast fried to perfection, accompanied with cooked vegetables. Add a choice of pasta."},
+      {"name":"Grilled Fish","price":1350,"description":"Grilled Nile perch accompanied with side salad. Add a choice of pasta."},
+      {"name":"Steak","price":1350,"description":"Beef fillet accompanied with cooked vegetables. Add a choice of pasta."}
+    ]},
+    {"id":"pizza","name":"Pizza","items":[
+      {"name":"Quattro Formaggi","price":1099,"description":"Italian pizza crust topped with four types of cheese: mozzarella, gouda, provolone and Parmigiano.","review":"Photo heading partly covered by glare; full name confirmed by supplied brief."},
+      {"name":"Margherita","price":900,"description":"Italian pizza crust topped with homemade tomato sauce and mozzarella cheese."},
+      {"name":"Pepperoni","price":900,"description":"Italian pizza crust topped with homemade tomato sauce, pepperoni and mozzarella cheese."},
+      {"name":"Veggie","price":800,"description":"Italian pizza crust topped with homemade tomato sauce and seasonal vegetables."},
+      {"name":"Quattro Stagioni","price":1099,"description":"Italian pizza crust topped with four types of sections: beef, chicken, olive and bacon.","review":"Printed description says 'four types of seasons'; normalized to sections."},
+      {"name":"Beef","price":950,"description":"Italian pizza crust topped with homemade tomato sauce, beef and mozzarella cheese."},
+      {"name":"Tuna","price":950,"description":"Italian pizza crust topped with homemade tomato sauce, tuna and mozzarella cheese."},
+      {"name":"Chicken","price":950,"description":"Italian pizza crust topped with homemade tomato sauce, grilled chicken and mozzarella cheese."}
+    ]},
+    {"id":"fast-foods","name":"Fast Foods","items":[
+      {"name":"Mammamia Burger","price":1099,"description":"Three sliders.","review":"Photo reads 'Three sliders (one with beef, second with beef and' and stops. Name follows brief; remaining filling not inferred."},
+      {"name":"Cheese Burger","price":950,"description":"Two sliders, both with beef topped with cheese.","review":"Photo ends 'and served' with no accompaniment. Known ingredients retained; missing accompaniment not inferred."},
+      {"name":"Tuna Sandwich","price":900,"description":"Two sliders, both with light tuna, served with French fries or salad.","seasonal":"Available only during fasting season"},
+      {"name":"Crispy Fish Burger","price":999,"description":"Two sliders, both with fried fish, served with French fries or salad.","seasonal":"Available only during fasting season"},
+      {"name":"Burger","price":750,"description":"Two sliders, both with beef, served with French fries or salad."},
+      {"name":"Crispy Chicken Burger","price":999,"description":"Two sliders, both with breaded chicken, served with French fries or salad."},
+      {"name":"Veggie Sandwich","price":750,"description":"Two sliders, both with vegetables, served with French fries or salad.","seasonal":"Available only during fasting season"},
+      {"name":"Club Sandwich","price":900,"description":"Chicken, mozzarella, mushroom, sweet corn, tomato and onion with homemade vinaigrette mayonnaise sauce."}
+    ]},
+    {"id":"traditional","name":"Traditional","items":[
+      {"name":"Chiqina Tibs","price":999,"description":"Fillet served in the traditional way with injera.","review":"Photo appears 'Chiqina tibs'; retain owner-supplied Chiqina Tibs spelling pending restaurant approval."},
+      {"name":"Quanta Firfir","price":800,"description":"Shredded injera dipped in homemade firfir sauce, seasoned butter, aged beef and more."},
+      {"name":"Fasting Firfir","price":600,"description":"Shredded injera dipped in homemade firfir sauce, seasoned butter and more.","review":"Printed menu explicitly lists seasoned butter. Preserve this and ask restaurant to confirm; no vegan claim."},
+      {"name":"Tibs Firfir","price":800,"description":"Shredded injera dipped in homemade firfir sauce, seasoned butter, beef and more."},
+      {"name":"Tuna Firfir","price":800,"description":"Shredded injera dipped in homemade firfir sauce, seasoned butter, tuna and more."},
+      {"name":"Shiro","price":599,"description":"Homemade shiro served with injera."}
+    ]}
+  ]
+}
